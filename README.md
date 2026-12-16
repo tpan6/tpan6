@@ -21,4 +21,4 @@ biomedical research.
 - [youtube-summarizer-n8n](https://github.com/tpan6/youtube-summarizer-n8n): open a YouTube video,
   get a summary by email. n8n + Ollama, all local
 
-<sub>Python · TypeScript · Flask · PySide6 / PyQt6 · LangGraph · Docker · n8n</sub>
+<sub>Python - TypeScript - Flask - PySide6 / PyQt6 · LangGraph - Docker - n8n</sub>
